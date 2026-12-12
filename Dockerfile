@@ -1,4 +1,4 @@
-FROM node:26.13.1-slim
+FROM node:26.15.0-slim
 
 ENV NODE_ENV=production
 ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
